@@ -1,0 +1,14 @@
+.toggle {
+    border: 2px solid black;
+    width: 64px;
+    height: 64px;
+    border-radius: 32px;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.toggle.active {
+    background: yellow;
+}
+
+/*# sourceMappingURL=/redux_practice_with_parcel.9ad09f98.css.map */
